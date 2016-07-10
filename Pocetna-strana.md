@@ -20,3 +20,6 @@ Dalje, klikom na link "Cenovnik", otvara se stranica sa opisom tipova prijava ka
 Nacini koriscenja su razvrstani po broju korisnika kao i po mogucnoscu koriscenja nekih naprednijih funkcionalnosti same aplikacije.
 
 Za detaljnije opise ili cak i demo prezentaciju potrebno je kontaktirati autore programa. 
+
+
+**NAPOMENA: Svim do sada navedenim stranicama: pocetna, funkciionalnosti i cenovnik moze se pristupiti bez izricitog prijavljivanja na sistem.**
