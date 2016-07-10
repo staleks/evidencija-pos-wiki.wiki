@@ -11,7 +11,10 @@ Medjutim danas, u 21. veku, kada vecina korisnika ima "siroko-pojasnu" internet 
 
 Dugogodisnje iskustvo u pruzanju podrske za program Evidencija (desktop aplikacija), a u skladu sa zahtevima novog doba, daje nam za pravo da se postavimo kao lider u pruzanju ove vrste usluge za sve servise mobilnih telefona.
 
-Prednosti "Evidencija POS" aplikacije:
+## Prednosti "Evidencija POS" aplikacije
+
+Ovde cemo pobrojati samo neke od prednosti novog sistema "Evidencija POS"
+
 - dostupnost 100% vremena
 - podaci su Vam na raspolaganju 24/7 (dok god imate internet konekciju)
 - nezavisnost od operativnog sistema (potreban vam je samo browser)
