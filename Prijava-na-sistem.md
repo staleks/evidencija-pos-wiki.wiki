@@ -49,3 +49,9 @@ Nakon sto je korisnik, klikom na dugme "Prijava", izabrao da se prijavi na siste
 
 Pogledajte sliku:
 ![Login form](https://github.com/staleks/evidencija-pos-wiki/blob/master/wiki-004.png)
+
+
+Ukoliko je doslo do greske pri unosu korisnickog imena i/ili lozinke, sistem ce korisnika obavestiti o tome. 
+
+Pogledajte sliku:
+![Login form error](https://github.com/staleks/evidencija-pos-wiki/blob/master/wiki-005.png)
