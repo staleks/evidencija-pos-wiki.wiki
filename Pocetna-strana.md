@@ -5,3 +5,5 @@ Kako smo vec i naveli u uvodu, "Evidencija POS" aplikacija je smestena u "cloud-
 Potrebno je da imate bar jedan "browser" (internet pregledac) instaliran na vasem racunaru i vec ste spremni za rad. Aplikacija se aktivno testira sa Google Chrome i Mozilla Firefox browser-ima, a u vecini slucajeva IE bi takodje trebao da je podrzan.
 
 Kada otvorite browser, potrebno je da ukucate [http://www.evidencija-pos.com](http://www.evidencija-pos.com) i odete na tu lokaciju.
+
+Nakon sto se otvori lokacija izgled stranice bi trebao da je kao na sledecoj slici:
