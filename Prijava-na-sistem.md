@@ -41,3 +41,11 @@ Ukoliko ste vec korisnici aplikacije, tj. ukoliko su Vam poslata prava pristupa 
 
 Pogledajte sliku:
 ![Prijava na sistem](https://github.com/staleks/evidencija-pos-wiki/blob/master/wiki-002.png)
+
+
+## Login strana
+
+Nakon sto je korisnik, klikom na dugme "Prijava", izabrao da se prijavi na sistem, sledeca stranica je "Login" forma u kojoj korisnik treba da ostavi svoje podatke.
+
+Pogledajte sliku:
+![Login form](https://github.com/staleks/evidencija-pos-wiki/blob/master/wiki-004.png)
