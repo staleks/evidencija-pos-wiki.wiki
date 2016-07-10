@@ -26,10 +26,10 @@ Ovde cemo pobrojati samo neke od prednosti novog sistema "Evidencija POS"
 
 ## Osnovne karakteristike
 
-- browser bazirana aplikacija, nema instalacije
+- browser bazirana aplikacija (nema instalacije)
 - troskovi odrzavanja aplikacije su uracunati u redovnu cenu
 - mogucnost brzog resavanja problema
-- unapredjenja aplikacije su takodje uracunata u cenu
+- redovna unapredjenja aplikacije (takodje uracunata u cenu)
 
 Sistem prepoznaje 3 (tri) vrste korisnika: _VLASNIKA_, _MANAGER SERVISA_ i _SERVISERA_.
 
