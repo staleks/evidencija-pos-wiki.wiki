@@ -1,5 +1,8 @@
 # Prijava na sistem
 
+
+## Inicijalno podesavanje
+
 Ukoliko po prvi put koristite aplikaciju Evidencija POS, savetujemo Vam da kontaktirate autore programa kako bi se izvrsilo inicijalno podesavanje za Vas servis/kompaniju.
 
 Kontak osoba:
@@ -27,3 +30,9 @@ Korisnicka rola moze biti jedna od sledecih:
 - _USER_.
 
 
+## Redovna prijava na sistem
+
+Ukoliko ste vec korisnici aplikacije, tj. ukoliko su Vam poslata prava pristupa na aplikaciju: korisnicko ime (_username_) i lozinka (_password_), potrebno je da na pocetnoj stranici [http://www.evidencija-pos.com](http://www.evidencija-pos.com), kliknete na dugme "Prijava" u gornjem, sredisnjem delu ekrana kako bi ste otvorili "Login" stranicu na kojoj treba da unesete vase kredencijale.
+
+Pogledajte sliku:
+![Prijava na sistem](https://github.com/staleks/evidencija-pos-wiki/blob/master/wiki-002.png)
