@@ -11,8 +11,8 @@ Nakon sto se otvori lokacija izgled stranice bi trebao da je kao na sledecoj sli
 
 
 Ovde ce te primetiti nekoliko linkova u zaglavlju stranice:
-- Funkcionalnosti
-- Cenovnik
+- [funkcionalnosti](http://www.evidencija-pos.com/features)
+- [cenovnik](http://www.evidencija-pos.com/pricing)
 
 Ukoliko kliknete na link "Funkcionalnosti", otvara se stranica koja podrobnije opisuje neke od glavnih osobina "Evidencija POS" aplikacije.
 
