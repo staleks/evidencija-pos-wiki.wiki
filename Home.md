@@ -22,3 +22,17 @@ Ovde cemo pobrojati samo neke od prednosti novog sistema "Evidencija POS"
 - backup podataka u "cloud-u"
 - multi-jezicnost
 - analiza poslovanja i uporedni prikaz
+
+
+## Osnovne karakteristike
+
+- browser bazirana aplikacija, nema instalacije
+- troskovi odrzavanja aplikacije su uracunati u redovnu cenu
+- mogucnost brzog resavanja problema
+- unapredjenja aplikacije su takodje uracunata u cenu
+
+Sistem prepoznaje 3 (tri) vrste korisnika: _VLASNIKA_, _MANAGER SERVISA_ i _SERVISERA_.
+
+Svaki od ovih tipova korisnika imaju svoje funckionalnosti rasporedjene po hijerahijskoj lestvici. Na primer, recimo _MANAGER SERVISA_, moze da dodaje, de-aktivira druge korisnike, ili _VLASNIK_ servisa moze da dobije istoriju dogadjaja u servisu radi vrsenja kontrole.
+
+
