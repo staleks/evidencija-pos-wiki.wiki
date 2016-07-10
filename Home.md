@@ -17,4 +17,5 @@ Prednosti "Evidencija POS" aplikacije:
 - nezavisnost od operativnog sistema (potreban vam je samo browser)
 - update aplikacije se vrsi centralizovano, na jednom mestu a vi dobijate novu verziju odmah po update-u
 - backup podataka u "cloud-u"
+- multi-jezicnost
 - analiza poslovanja i uporedni prikaz
