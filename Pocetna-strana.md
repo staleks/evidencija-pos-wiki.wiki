@@ -22,4 +22,4 @@ Nacini koriscenja su razvrstani po broju korisnika kao i po mogucnoscu koriscenj
 Za detaljnije opise ili cak i demo prezentaciju potrebno je kontaktirati autore programa. 
 
 
-**NAPOMENA: Svim do sada navedenim stranicama: pocetna, funkciionalnosti i cenovnik moze se pristupiti bez izricitog prijavljivanja na sistem.**
+**NAPOMENA: Svim do sada navedenim stranicama: pocetna, funkcionalnosti i cenovnik moze se pristupiti bez izricitog prijavljivanja na sistem.**
