@@ -10,8 +10,7 @@ ostavlja mogucnost da se isprate akcije prijavljenog korisnika.
 
 Ukoliko po prvi put koristite aplikaciju Evidencija POS, savetujemo Vam da kontaktirate autore programa kako bi se izvrsilo inicijalno podesavanje za Vas servis/kompaniju.
 
-Kontak osoba:
-Aleksandar Stoisavljevic (staleks@gmail.com)
+Kontak: info@evidencija-pos.com
 
 Neke od osnovnih stvari koje treba da pripremite za inicijalno podesavanje su:
 - naziv kompanije/servisa
@@ -40,7 +39,7 @@ Korisnicka rola moze biti jedna od sledecih:
 Ukoliko ste vec korisnici aplikacije, tj. ukoliko su Vam poslata prava pristupa na aplikaciju: korisnicko ime (_username_) i lozinka (_password_), potrebno je da na pocetnoj stranici [http://www.evidencija-pos.com](http://www.evidencija-pos.com), kliknete na dugme "Prijava" u gornjem, sredisnjem delu ekrana kako bi ste otvorili "Login" stranicu na kojoj treba da unesete vase kredencijale.
 
 Pogledajte sliku:
-![Prijava na sistem](https://github.com/staleks/evidencija-pos-wiki/blob/master/wiki-002.png)
+![Prijava na sistem](https://github.com/staleks/evidencija-pos-wiki/blob/master/user_guide_001.png)
 
 
 ## Login strana
@@ -48,10 +47,10 @@ Pogledajte sliku:
 Nakon sto je korisnik, klikom na dugme "Prijava", izabrao da se prijavi na sistem, sledeca stranica je "Login" forma u kojoj korisnik treba da ostavi svoje podatke.
 
 Pogledajte sliku:
-![Login form](https://github.com/staleks/evidencija-pos-wiki/blob/master/wiki-004.png)
+![Login form](https://github.com/staleks/evidencija-pos-wiki/blob/master/user_guide_002.png)
 
 
 Ukoliko je doslo do greske pri unosu korisnickog imena i/ili lozinke, sistem ce korisnika obavestiti o tome. 
 
 Pogledajte sliku:
-![Login form error](https://github.com/staleks/evidencija-pos-wiki/blob/master/wiki-005.png)
+![Login form error](https://github.com/staleks/evidencija-pos-wiki/blob/master/user_guide_003.png)
