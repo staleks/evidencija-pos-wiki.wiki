@@ -3,3 +3,4 @@
 * [Prijava na sistem](https://github.com/staleks/evidencija-pos-wiki/wiki/Prijava-na-sistem)
 * [Glavna strana](https://github.com/staleks/evidencija-pos-wiki/wiki/Glavna-strana)
 * [Proizvodjaci i modeli](https://github.com/staleks/evidencija-pos-wiki/wiki/Proizvodjaci-&-Modeli)
+* [Komitenti](https://github.com/staleks/evidencija-pos-wiki/wiki/Komitenti)
