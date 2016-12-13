@@ -5,3 +5,9 @@ Podaci koje imamo se odnose na one "velike" (kao sto su naravno Samsung, Nokia, 
 
 Prikaz liste proizvodjaca:
 ![Lista proizvodjaca](https://github.com/staleks/evidencija-pos-wiki/blob/master/user_guide_007.png)
+
+
+Svesni da je pretraga jedna od kljucnih funkcionalnosti, pogotovo u svetlu kolicine podataka kojom aplikacija raspolaze, korisnicki interfejs je prilagodjen, unificiran, pa je pretragu lako odraditi.
+
+Prikaz pretrage nad listom prozivodjaca (po nazivu proizvodjaca):
+![Pretraga liste proizvodjaca po nazivu](https://github.com/staleks/evidencija-pos-wiki/blob/master/user_guide_008.png)
