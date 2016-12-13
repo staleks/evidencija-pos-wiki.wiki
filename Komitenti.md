@@ -23,5 +23,6 @@ Prikaz forme:
 
 Nakon uspesnog unosa, komitent kojeg ste uneli vam ostaje u sistemu non-stop. Kao sto smo vec naveli,
 komitenti su u jedinstvenoj listi.
+
 Prikaz jedinstvene liste komitenata:
 ![Lista proizvodjaca](https://github.com/staleks/evidencija-pos-wiki/blob/master/user_guide_011.png)
