@@ -31,7 +31,7 @@ Ovde cemo pobrojati samo neke od prednosti novog sistema "Evidencija POS"
 - mogucnost brzog resavanja problema
 - redovna unapredjenja aplikacije (takodje uracunata u cenu)
 
-Sistem prepoznaje 3 (tri) vrste korisnika: _VLASNIKA_, _MANAGER SERVISA_ i _SERVISERA_.
+Sistem prepoznaje 5 (pet) vrsta korisnika: _VLASNIKA_, _MANAGER SERVISA_, _SERVISERA_, _POS_ i _USER_.
 
 Svaki od ovih tipova korisnika imaju svoje funckionalnosti rasporedjene po hijerahijskoj lestvici. Na primer, recimo _MANAGER SERVISA_, moze da dodaje, de-aktivira druge korisnike, ili _VLASNIK_ servisa moze da dobije istoriju dogadjaja u servisu radi vrsenja kontrole.
 
