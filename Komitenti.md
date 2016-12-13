@@ -26,3 +26,11 @@ komitenti su u jedinstvenoj listi.
 
 Prikaz jedinstvene liste komitenata:
 ![Lista proizvodjaca](https://github.com/staleks/evidencija-pos-wiki/blob/master/user_guide_011.png)
+
+Od obaveznih polja, jedino je naziv komitenta. Sve ostalo su opciona polja. Naravno imajte u vidu da
+sto ste u azurniji u prikupljanju podataka o Vasim komitentima to ce Vam se vremenom ti podaci vise
+isplatiti.
+
+Recimo, ukoliko prikupite broj mobilnog telefona vaseg komitenta, mozete tu informaciju kasnije iskoristiti da 
+pozovete i saopstite da je servis zavrsen. Takodje, uneti email mozete kasnije iskoristiti za neke promotivne
+kampanje i slicno. 
