@@ -64,3 +64,17 @@ Takodje vreme poslednje promene na radnom nalogu se pamti. Ukoliko se ova dva vr
 - STATUS - oznacava status radnog naloga. Sistem prepoznaje nekoliko statusa o kojima ce biti reci malo kasnije.
 
 
+**FINANSIJSKI PREGLED**
+
+Ova sekcija je trenutni graficki prikaz finansijskog stanja za izabrani dan. 
+Informacije koje pruza su:
+- kolika je ocekivana naplata
+- kolika je ostvarena naplata.
+
+Takodje ostvarena naplata je segmentirana na: ZARADU i DELOVE.
+
+
+**URADJENO PO SERVISERU**
+
+Jos jedan graficki prikaz o uradjenim servisnim nalozima po serviseru. Ovaj graficki prikaz je isto segmentiran po uradjenom, zaradi i delovima.
+
