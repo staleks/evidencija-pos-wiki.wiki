@@ -1,5 +1,3 @@
-# Prijava na sistem
-
 Da bi ste bili u mogucnosti da koristite aplikaciju, potrebno je da imate pristupno korisnicko ime i lozinku.
 Korisnicko ime i lozinka jedinstveno odredjuju korisnika i kompaniju/servis kome korisnik pripada.
 
