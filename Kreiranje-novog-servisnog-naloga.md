@@ -11,3 +11,4 @@ Nakon toga otvara se forma za unos podataka o radnom nalogu. Otvaranje radnog na
 - NAPOMENA (vizuelni pregled telefona, neke napomene, ...)
 - DOGOVORENA CENA (cena koja je prihvatljiva za komitenta)
 
+![Forma za unos radnog naloga](https://github.com/staleks/evidencija-pos-wiki/blob/master/user_guide_018.png)
