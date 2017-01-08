@@ -1,4 +1,4 @@
-Zeleli da se pohvalimo zavidnim nivoom podataka o proizvodjacima i modelima koje smo skupljali tokom godina.
+Mozemo da se pohvalimo zavidnim nivoom podataka o proizvodjacima i modelima koje smo skupljali tokom godina.
 
 Kao glavnu bazu znanja smo koristili cuveni forum GSM Arena (http://www.gsmarena.com/), i godinama koje su za nama pazljivo skupljali podatke. Danas 10-ak godina kasnije u nasoj bazi se nalazi preko 170 proizvodjaca i preko 8500 modela.
 Podaci koje imamo se odnose na one "velike" (kao sto su naravno Samsung, Nokia, Alcatel, ...) tako i na one male kao sto su (Allview, Telit, i drugi).
