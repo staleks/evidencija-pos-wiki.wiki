@@ -9,9 +9,30 @@ Vodjenje lager liste, zbog jednostavnije pretrage i manipulacije delovima i sklo
 
 ## Kategorija proizvoda
 
+Do funkcije programa za vodjenje kategorije proizvoda dolazite tako sto cete na pocetnoj strani, u meniju "Katalog", izabrati "Kategorije proizvoda". Pogledati sliku ispod.
+
 ![Kategorije Proizvoda Pocetna](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-01.png)
+
+**NAPOMENA:** Lager lista je jos u fazi testiranja, te ista mozda nije dostupna svim korisnicima. Za vise detalja potrebno je obratiti se tehnickoj podrsci na info@evidencija-pos.com
+
+
+Nakon toga ce vam se pojaviti lista vec unetih kategorija (ili prazna lista ukoliko nema definisane ni jedne kategorije). Pogledati sliku ispod.
+
 ![Kategorije Proizvoda Lista](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-02.png)
+
+Kategorije proizvoda predstavljaju deljeni resurs izmedju svih servisa. Sve u cilju prevencije da se slicni podaci bespotrebno dupliraju. Recimo kategorija "Zastitna stakla", bice kategorija koja je deljena medju svim servisima. Iz tog razloga, promena kategorije i brisanje iste nece biti moguca (da ne bi servisi uticali na rad jedni drugima).
+Ukoliko vam vas proizvod ne odgovara ni jednoj ponudjenoj kategoriji uvek cete biti u mogucnosti da definisete novu kategoriju koja bi bila specificna samo za vas.
+
+Takodje obratite paznju da ce definisanje "Kategorija proizvoda" i samih "Proizvoda" biti omoguceno samo korisnicima aplikacije koji imaju pristup sa role-om "VLASNIK" ili "MANAGER".
+Odrzavanje ove liste pada najvise na teret osoboma koji znaju sta rade i kako hoce da organizuju ove liste.
+
+Sama "Lager lista", odnosno kolicina nekog proizvoda na lageru ce biti moguca za sve korisnike.
+
+Unos nove kategorije proizvoda se obavlja unosom naziva kategorije.
 ![Kategorije Proizvoda Unos](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-03.png)
+
+Nakon unosa potrebno je pritisnuti dugme "Sacuvaj" i time ce nova kategorija biti sacuvana.
+Obratite paznju da ce vas program upozoriti ukoliko unesete kategoriju istog imena. Dupliranje imena kategorije nije dozvoljeno.
 
 ## Proizvod
 
