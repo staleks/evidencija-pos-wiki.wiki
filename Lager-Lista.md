@@ -36,4 +36,9 @@ Obratite paznju da ce vas program upozoriti ukoliko unesete kategoriju istog ime
 
 ## Proizvod
 
+![Proizvod Pocetna](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-11.png)
+![Proizvod Filtered 1](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-12.png)
+![Proizvod Filtered 2](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-13.png)
+![Proizvod Unos](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-14.png)
+
 ## Lager lista
