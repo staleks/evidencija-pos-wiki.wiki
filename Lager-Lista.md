@@ -7,8 +7,12 @@ odmah znao kojim delovima servis raspolaze, a sve u cilju sto preciznije potvrde
 
 Vodjenje lager liste, zbog jednostavnije pretrage i manipulacije delovima i sklopovima, podelili smo na:
 
-## Kategorije proizvoda
+## Kategorija proizvoda
 
-## Proizvode
+![Kategorije Proizvoda Pocetna](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-01.png)
+![Kategorije Proizvoda Lista](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-02.png)
+![Kategorije Proizvoda Unos](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-03.png)
+
+## Proizvod
 
 ## Lager lista
