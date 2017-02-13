@@ -13,6 +13,6 @@ Prikaz pretrage nad listom prozivodjaca (po nazivu proizvodjaca):
 ![Pretraga liste proizvodjaca po nazivu](https://github.com/staleks/evidencija-pos-wiki/blob/master/user_guide_008.png)
 
 
-Kao sto smo vec naveli, i lista modela je veoma velika (preko 8500), pa na sledecoj slici mozete videti i 
+Kao sto smo vec naveli, i lista modela je veoma velika (preko 9200), pa na sledecoj slici mozete videti i 
 pretragu modela uredjaja po nazivu:
 ![Pretraga liste modela po nazivu](https://github.com/staleks/evidencija-pos-wiki/blob/master/user_guide_009.png)
