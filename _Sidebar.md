@@ -6,3 +6,4 @@
 * [Komitenti](https://github.com/staleks/evidencija-pos-wiki/wiki/Komitenti)
 * [Dobavljaci](https://github.com/staleks/evidencija-pos-wiki/wiki/Dobavljaci)
 * [Novi radni nalog](https://github.com/staleks/evidencija-pos-wiki/wiki/Kreiranje-novog-servisnog-naloga)
+* [Lager lista] (https://github.com/staleks/evidencija-pos-wiki/wiki/Lager-Lista)
