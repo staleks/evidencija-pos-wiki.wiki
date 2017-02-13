@@ -36,9 +36,38 @@ Obratite paznju da ce vas program upozoriti ukoliko unesete kategoriju istog ime
 
 ## Proizvod
 
+Do funkcije programa za vodjenje proizvoda dolazite tako sto cete na pocetnoj strani, u meniju "Katalog", izabrati "Proizvodi". Pogledati sliku ispod.
+
 ![Proizvod Pocetna](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-11.png)
+
+Nakon sto se stranica otvori, sa leve strane se nalazi spisak definisanih kategorija. Lista predstavlja listu koja je definisana kao deo "Kategorije proizvoda". Po ucitavanju uvek ce biti izabrana prva sa liste kategorija.
+Sa desne strane se nalazi lista proizvoda.
+Ono sto smo smatrali bitnim da bude u tabelarnom prikazu su:
+- INTERNI KOD/BARCODE
+- NAZIV
+- DOBAVLJAC,
+- ULAZNA CENA
+- IZLAZNA CENA i
+- STATUS
+
+Pogledati sliku ispod.
 ![Proizvod Filtered 1](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-12.png)
+
+Ukoliko izaberete sa leve strane neku drugu kategoriju, tako ce se i lista proizvoda sa desne strane promeniti i reflekotovati izbor. Pogledati sliku ispod.
 ![Proizvod Filtered 2](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-13.png)
+
+Proizvod sam po sebi ima vise detalja od prikazanih. Za jedan proizvod moze da se definisu sledeci parametri:
+- KATEGORIJA - kojoj proizvod pripada
+- NAZIV
+- INTERNA SIFRA
+- BARCODE
+- OPIS
+- ULAZNA CENA
+- IZLAZNA CENA
+- DOBAVLJAC
+- NAPOMENA
+
+Pogledati sliku ispod.
 ![Proizvod Unos](https://github.com/staleks/evidencija-pos-wiki/blob/master/lager-lista-14.png)
 
 ## Lager lista
